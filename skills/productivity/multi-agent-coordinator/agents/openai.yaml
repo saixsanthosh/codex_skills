@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Agent Coordinator"
+  short_description: "Coordinate multiple agents or threads on complex tasks."
+  default_prompt: "Use this skill to decide whether a task should be split across multiple agents or threads, delegate bounded subtasks, and integrate their results safely."
