@@ -18,7 +18,7 @@ This library covers user-global skills. Codex system and plugin-cache skills are
 
 For a project, consult the index, then read only the relevant skill under the global path. The global instructions in %USERPROFILE%/.codex/AGENTS.md point future Codex sessions to this library and define safety overrides.
 
-The library is local at %USERPROFILE%/Projects/codex_skills. GitHub publication is pending authenticated repository creation; no remote repository or push is claimed yet.
+The library is checked out at %USERPROFILE%/Projects/codex_skills and published in the private GitHub repository https://github.com/saixsanthosh/codex_skills. The main branch tracks the local commit history.
 
 ## Security decisions
 
@@ -30,4 +30,5 @@ The library is local at %USERPROFILE%/Projects/codex_skills. GitHub publication 
 - No persistent Record & Replay capability was found.
 
 See SECURITY_AUDIT.md before using skills that run helpers, install packages, access external services, upload data, or deploy.
+
 

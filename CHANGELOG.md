@@ -9,3 +9,5 @@
 - Added the verified find-skills upstream commit to the global skill lock.
 - Rejected Remotion Elements; left Excalidraw uninstalled pending license verification.
 
+
+- Created the private GitHub repository and pushed the library on main.
