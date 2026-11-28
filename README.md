@@ -5,13 +5,14 @@ A pinned, reusable catalog for the 130 user-global Codex skills installed in %US
 ## Contents
 
 - SKILL_INDEX.md lists every user-global skill and its source, pin, security status, and library path.
+- WORKFLOW_INDEX.md lists reusable workflows, role cards, prompts, and templates.
 - MANIFEST.json is the machine-readable inventory.
 - skills/ mirrors 106 skills whose upstream source and redistribution license were verified.
 - 24 skills without confirmed repository-level redistribution terms remain installed globally and are indexed as local-only.
-- workflows/ and templates/ provide repeatable project processes.
+- workflows/, agents/, prompts/, and templates/ provide repeatable project processes, role cards, and prompt patterns.
 - SECURITY_AUDIT.md, SECURITY.md, and licenses/ record review results and notices.
-- documentation/ and research/ contain the system scan, Desktop report, discovery log, and synchronized global instructions.
-- scripts/audit-global-skills.ps1 checks local discovery metadata without changing files or using the network.
+- documentation/ and research/ contain the system scan, capability map, resource/MCP directory, discovery log, validation scope, and synchronized global instructions.
+- scripts/audit-global-skills.ps1 checks global discovery metadata; scripts/find-skills.ps1 searches the index read-only.
 
 This library covers user-global skills. Codex system and plugin-cache skills are managed separately and are not copied here.
 
@@ -38,6 +39,16 @@ The library is checked out at %USERPROFILE%/Projects/codex_skills and published 
 - No persistent Record & Replay capability was found.
 
 See SECURITY_AUDIT.md before using skills that run helpers, install packages, access external services, upload data, or deploy.
+
+## Reusable project assets
+
+- `documentation/capability-taxonomy.md` maps the 24 requested domains to installed skills and known gaps.
+- `documentation/resource-and-mcp-inventory.md` separates current-session tool surfaces, MCP configuration observations, and external reference directories.
+- `agents/roles/` and `agents/teams.md` are reusable prompt profiles; they do not configure Codex custom agents.
+- `workflows/` contains website, brand, image, graphics, motion/video, 3D, shaders, campus navigation, AI production, debate, research, planning, and handoff processes.
+- `prompts/prompt-studio.md` and `templates/` provide reusable brief, rights, and quality evaluation patterns.
+- `documentation/validation-report.md` records manual dry runs and identifies checks not performed live.
+- `WORKFLOW_INDEX.md` is the entry point for the reusable non-skill assets.
 
 
 

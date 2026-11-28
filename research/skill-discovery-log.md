@@ -28,3 +28,7 @@ Every installed skill bundle was inspected before install, copied globally with 
 ## User-provided credentials
 
 The attached request contains plaintext Higgsfield API credential values. They were not used, copied, or added to any repository. Rotate/revoke them because they were included in the attachment.
+
+## Resource references reviewed for the completion pass
+
+Primary/current references checked: W3C WCAG 2.2; MDN WebGPU API (limited availability note); Three.js documentation; Blender documentation; MapLibre GL JS documentation; MCP documentation and official registry; Openverse API; and Poly Haven license terms. Links and per-resource review boundaries are in `documentation/resource-and-mcp-inventory.md`. The design galleries, component catalogs, font/icon directories, and asset marketplaces listed there are discovery leads, not full repository/security/license audits. No resource was installed or connected in this pass.

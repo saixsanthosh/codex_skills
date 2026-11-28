@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026-11-28
+- Added a 24-domain capability map, session-aware resource/MCP inventory, role prompt profiles, reusable team patterns, creative workflows, prompt studio, project-memory workflow, and protocol validation cases.
+- Added a read-only skill-index search script; no new applications, MCPs, models, API keys, packages, or recurring jobs were configured.
 - Installed five pinned, manually audited global skills: prompt-optimizer, property-based-testing, agentic-actions-auditor, geopandas, and geomaster.
 - Mirrored full upstream license texts and reviewed skill bundles; did not execute helpers or install domain dependencies/apps.
 - Added system, Desktop scan, and security discovery records; rejected debate-skill and skill-scanner for documented security risks.

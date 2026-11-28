@@ -8,12 +8,12 @@ Audit date: 2026-11-28 (Asia/Calcutta)
 - Codex desktop package `26.1120.6357.0`; bundled CLI reports `codex-cli 0.171.0-alpha.13.2`.
 - User-global skill root: `C:\Users\saisa\.agents\skills`.
 - Codex user instructions: `C:\Users\saisa\.codex\AGENTS.md`.
-- Codex user config exists at `C:\Users\saisa\.codex\config.toml`; observed MCP section names are `node_repl` and `node_repl.env`. Values were not copied to this report.
+- Codex user config exists at `C:\Users\saisa\.codex\config.toml`; observed MCP config identifiers were `node_repl` and its nested `env` table. Values were not copied to this report.
 - Codex plugin cache contains 165 `SKILL.md` files; those system/plugin skills are managed separately from the 130 user-global skills cataloged here.
 
 ## Tooling signals
 
-- Git 2.56.0; repository remote `https://github.com/saixsanthosh/codex_skills.git`; remote main matched local commit `79e23b0f7ec7e38131e7059a054010858752fc14` before this continuation.
+- Git 2.56.0; repository remote `https://github.com/saixsanthosh/codex_skills.git`; remote main matched local commit `a32b1a5aa175e769815c59e67dddc0b6bc8e44ff` at the start of this documentation completion pass.
 - GitHub CLI 2.104.0 is installed, but `gh auth status` is unauthenticated. Public Git fetch works; push status is reported after the current commit check.
 - Node.js 24.20.0 / npm 11.19.0; Python 3.13.17 / pip 26.2.2. pnpm is present in the Codex runtime. Docker and uv are not on PATH; yarn is not on PATH.
 - Blender and ComfyUI were not found on PATH, in Start apps, or in the checked uninstall registry entries. This is an inventory signal, not proof no portable copy exists elsewhere.

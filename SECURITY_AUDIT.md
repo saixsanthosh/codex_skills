@@ -4,7 +4,7 @@ Audit date: 2026-11-28 (Asia/Calcutta)
 
 ## Scope and method
 
-The user-global inventory contains 125 skill directories and 2,022 files (about 16.8 MB). Every directory has a SKILL.md; all entries were cataloged from the global Skills lock. Source repositories and immutable refs were recorded. License notices were checked at those refs. Static searches covered executable-like files and common network/process, destructive-write, credential, and obfuscation indicators. No unknown script was executed during the audit.
+The current user-global inventory contains 130 skill directories and 2,090 files (about 16.6 MiB). Each direct skill directory has a SKILL.md; all entries were cataloged from the global Skills lock. Source repositories and immutable refs were recorded. License notices were checked at those refs. Static searches covered executable-like files and common network/process, destructive-write, credential, and obfuscation indicators. No unknown script was executed during the audit.
 
 This review is not a guarantee that upstream code is harmless. Broad text searches produce false positives in documentation and examples. Review a helper again in the target project before running it, especially if the source or local files changed.
 
@@ -54,6 +54,10 @@ No persistent recorder/replayer capability was present. Task-scoped browser auto
 ## Not installed or configured
 
 Only the Composio CLI binary was added as a standalone tool. No Composio plugin, Impeccable engine/hooks, npm/Python dependencies, browser package, app, model, or API key was installed/configured.
+
+## Resource and MCP directory review
+
+`documentation/resource-and-mcp-inventory.md` is a link directory and environment snapshot, not a software installation list. Current-session tool namespaces are identified as session-scoped. Local config values were not copied. External directories, APIs, asset catalogs, and MCP registry entries are discovery leads only; no remote MCP server was installed or tested. Before connecting one, review its exact source/version, tools and permissions, data flows, credentials, network behavior, and license. Media and map entries require item/dataset-level rights, attribution, and terms checks.
 
 ## Local-only skill names
 
