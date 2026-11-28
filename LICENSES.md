@@ -18,6 +18,7 @@ Each mirrored skill is copied from the immutable commit listed in MANIFEST.json.
 | github/awesome-copilot | 8ecd5b17f02fe5fbebf35eccd1867265eded811f | MIT | licenses/github-awesome-copilot--MIT.txt |
 | humbleteam/design-review | bdc920463158625e81db77cb1c4245e98ec38d29 | MIT | licenses/humbleteam-design-review--MIT.txt |
 | jakubkrehel/skills | a72290d140249813898ba8648becf6415abcb059 | MIT | licenses/jakubkrehel-skills--MIT.txt |
+| K-Dense-AI/scientific-agent-skills | c21d13b3cc2894680229ba9959a53281acb9200e | MIT | licenses/K-Dense-AI-scientific-agent-skills--MIT.txt |
 | LetheChen/adversarial-review | 20138eb0aefb8f48d782818d6f89e5da7d074b9c | MIT | licenses/LetheChen-adversarial-review--MIT.txt |
 | mattpocock/skills | bbadaa631c37af594e5a05c9cefacd9956136b18 | MIT | licenses/mattpocock-skills--MIT.txt |
 | microsoft/playwright-cli | b21724888b8100b05ef8dee3a92f2bb03bf4dcde | Apache-2.0 | licenses/microsoft-playwright-cli--Apache-2.0.txt |
@@ -30,6 +31,7 @@ Each mirrored skill is copied from the immutable commit listed in MANIFEST.json.
 | remotion-dev/codex-plugin | add04b89fea3b0f225c62b5445881fdb14217f3e | MIT | licenses/remotion-dev-codex-plugin--MIT.txt |
 | scenario-labs/skills | 94cab3f1da47841f52d4c7b3ea8583aa13dd0eb9 | MIT | licenses/scenario-labs-skills--MIT.txt |
 | TenWalk/multi-agent-coordinator-skill | 287414040e9f4f2fd6a42722cb320cb3156addde | MIT | licenses/TenWalk-multi-agent-coordinator-skill--MIT.txt |
+| trailofbits/skills | 149d7b21f4067765b82e67029730b42d228ef4b4 | CC-BY-SA-4.0 | licenses/trailofbits-skills--CC-BY-SA-4.0.txt |
 | uizze/uizze | fc401e9e654cbafe427b0c98142fc8bccd0c4e7e | MIT | licenses/uizze-uizze--MIT.txt |
 | vercel-labs/agent-skills | 1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62 | Not verified for redistribution | not verified; source skills local-only |
 | vercel-labs/skills | e7fd0e9e52f029fe87729d8185cb8caf7049f678 | MIT | licenses/vercel-labs-skills--MIT.txt |

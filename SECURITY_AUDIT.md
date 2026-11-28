@@ -10,7 +10,7 @@ This review is not a guarantee that upstream code is harmless. Broad text search
 
 ## Inventory outcomes
 
-- 101 skills are mirrored here with a pinned source and verified permissive license; notices are in licenses/ or within the Anthropic skill folder.
+- 106 skills are mirrored here with a pinned source and verified permissive license; notices are in licenses/ or within the Anthropic skill folder.
 - 24 remain installed globally but local-only because the source has no verified full repository license: 19 from openai/skills and openai/plugins, and 5 from vercel-labs/agent-skills.
 - find-skills had no ref in the original lock. Its installed SKILL.md and license match the verified upstream commit e7fd0e9e52f029fe87729d8185cb8caf7049f678; the pin is now recorded.
 - Twelve mirrored skills carry use restrictions: webapp-testing, mcp-builder, impeccable, frontend-slides, composio, grilling, the four deployment skills, speech, and transcribe.
@@ -101,4 +101,20 @@ cloudflare-deploy, netlify-deploy, render-deploy, and vercel-deploy can publish 
 
 ## Review depth
 
-All 125 entries were inventoried and static-scanned. The eight newly added skills received manual review of their instructions and relevant helper/install sources. The remaining 117 were already installed: their source and license were checked for the mirror, and static indicators were searched, but every executable line was not re-audited manually. This limitation is recorded per entry in MANIFEST.json.
+All 130 entries were inventoried and static-scanned. The thirteen specifically added skills received manual review of their instructions and relevant helper/install sources. The remaining 117 were pre-existing: their source and license were checked for the mirror, and static indicators were searched, but every executable line was not re-audited manually. This limitation is recorded per entry in MANIFEST.json.
+
+## Continuation audit — 2026-11-28
+
+Five additional skills were reviewed at immutable commits and installed globally:
+
+- `prompt-optimizer` — APPROVED. Content-only; no runtime dependency or executable.
+- `property-based-testing` — APPROVED. Content-only; explicitly leaves new test-framework dependencies to the user.
+- `agentic-actions-auditor` — APPROVED WITH RESTRICTIONS. Static workflow review. Remote mode may use `gh api`; inspect exact targets and do not expose private repo data to untrusted contexts.
+- `geopandas` — APPROVED WITH RESTRICTIONS. Seven local helper scripts and six references were inspected; no helper executed. Helpers process local geodata and may write requested outputs. Never install the documented Python stack without explicit authorization; protect sensitive coordinates.
+- `geomaster` — APPROVED WITH RESTRICTIONS. One raster helper and fifteen references inspected; no helper executed. Optional services may require network, credentials, or packages; none were configured.
+
+The upstream Skill CLI installer was used with telemetry disabled and commit-pinned source URLs. Full upstream Apache-2.0, CC-BY-SA-4.0, and MIT texts were retained in the mirrored skill directories and `licenses/`. No candidate code, GIS helper, or installer script was run. No applications, packages, APIs, keys, or MCP servers were installed or configured in this continuation.
+
+Rejected: `aroc/debate-skill` due to automatic cross-provider CLI invocation with broad autonomy, possible transfer of project context, POSIX-only assumptions, and a temporary response file left behind; `getsentry/skill-scanner` due to secret-bearing lines being emitted in its scan output and shallow coverage. The EL4CTEO Blender pack was not installed: its installer deletes existing same-named skill folders, its recipe skill depends on sibling scripts/skills, and its many Blender helpers were not exhaustively audited. No Blender application was installed.
+
+The attached brief included plaintext Higgsfield credential values. They were not read into output, used, or copied into library files. Treat those values as exposed and rotate/revoke them.

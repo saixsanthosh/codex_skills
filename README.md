@@ -1,15 +1,16 @@
 # Codex Skills Library
 
-A pinned, reusable catalog for the 125 user-global Codex skills installed in %USERPROFILE%/.agents/skills.
+A pinned, reusable catalog for the 130 user-global Codex skills installed in %USERPROFILE%/.agents/skills.
 
 ## Contents
 
 - SKILL_INDEX.md lists every user-global skill and its source, pin, security status, and library path.
 - MANIFEST.json is the machine-readable inventory.
-- skills/ mirrors 101 skills whose upstream source and redistribution license were verified.
+- skills/ mirrors 106 skills whose upstream source and redistribution license were verified.
 - 24 skills without confirmed repository-level redistribution terms remain installed globally and are indexed as local-only.
 - workflows/ and templates/ provide repeatable project processes.
 - SECURITY_AUDIT.md, SECURITY.md, and licenses/ record review results and notices.
+- documentation/ and research/ contain the system scan, Desktop report, discovery log, and synchronized global instructions.
 - scripts/audit-global-skills.ps1 checks local discovery metadata without changing files or using the network.
 
 This library covers user-global skills. Codex system and plugin-cache skills are managed separately and are not copied here.
@@ -19,6 +20,13 @@ This library covers user-global skills. Codex system and plugin-cache skills are
 For a project, consult the index, then read only the relevant skill under the global path. The global instructions in %USERPROFILE%/.codex/AGENTS.md point future Codex sessions to this library and define safety overrides.
 
 The library is checked out at %USERPROFILE%/Projects/codex_skills and published in the private GitHub repository https://github.com/saixsanthosh/codex_skills. The main branch tracks the local commit history.
+
+## New capabilities added 2026-11-28
+
+- Prompt optimization with eval-based iteration (`prompt-optimizer`).
+- Property-based testing guidance (`property-based-testing`); dependencies remain user-approved.
+- Static audit guidance for GitHub Actions that invoke AI agents (`agentic-actions-auditor`).
+- Local geospatial vector and broader GIS/remote-sensing guidance (`geopandas`, `geomaster`); optional dependencies and external services were not installed or configured.
 
 ## Security decisions
 
@@ -32,3 +40,6 @@ The library is checked out at %USERPROFILE%/Projects/codex_skills and published 
 See SECURITY_AUDIT.md before using skills that run helpers, install packages, access external services, upload data, or deploy.
 
 
+
+- Rejected the cross-provider roc/debate-skill because its helper invokes broad autonomous CLI execution, can transmit project context, and leaves temporary response files.
+- Rejected getsentry/skill-scanner because its secret scan can print the detected secret-bearing source line.

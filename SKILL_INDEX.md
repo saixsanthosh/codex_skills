@@ -1,11 +1,12 @@
 # Global skill index
 
-125 user-global skills are installed in %USERPROFILE%/.agents/skills. System and plugin-cache skills are outside this inventory. Local-only entries are not mirrored because redistribution rights are unverified.
+130 user-global skills are installed in %USERPROFILE%/.agents/skills. System and plugin-cache skills are outside this inventory. Local-only entries are not mirrored because redistribution rights are unverified.
 
 | Skill | Category | Source @ commit | License | Status | Library copy |
 | --- | --- | --- | --- | --- | --- |
 | accessibility | design | addyosmani/web-quality-skills @ afa8da942115 | MIT | APPROVED | skills/design/accessibility |
 | adversarial-review | security | LetheChen/adversarial-review @ 20138eb0aefb | MIT | APPROVED | skills/security/adversarial-review |
+| agentic-actions-auditor | security | trailofbits/skills @ 149d7b21f406 | CC-BY-SA-4.0 | APPROVED WITH RESTRICTIONS | skills/security/agentic-actions-auditor |
 | animate | creative-media | emilkowalski/skills @ 0f2e23b32bb1 | MIT | APPROVED | skills/creative-media/animate |
 | animation-performance | creative-media | emilkowalski/skills @ 0f2e23b32bb1 | MIT | APPROVED | skills/creative-media/animation-performance |
 | api-and-interface-design | development | addyosmani/agent-skills @ 39b723ceebf8 | MIT | APPROVED | skills/development/api-and-interface-design |
@@ -43,6 +44,8 @@
 | frontend-slides | presentations | zarazhangrui/frontend-slides @ 9906a34d640d | MIT | APPROVED WITH RESTRICTIONS | skills/presentations/frontend-slides |
 | frontend-testing-debugging | development | openai/plugins @ d420d13051bf | unverified | NEEDS REVIEW | local-only |
 | frontend-ui-engineering | design | addyosmani/agent-skills @ 39b723ceebf8 | MIT | APPROVED | skills/design/frontend-ui-engineering |
+| geomaster | geospatial | K-Dense-AI/scientific-agent-skills @ c21d13b3cc28 | MIT | APPROVED WITH RESTRICTIONS | skills/geospatial/geomaster |
+| geopandas | geospatial | K-Dense-AI/scientific-agent-skills @ c21d13b3cc28 | MIT | APPROVED WITH RESTRICTIONS | skills/geospatial/geopandas |
 | gestures | design | emilkowalski/skills @ 0f2e23b32bb1 | MIT | APPROVED | skills/design/gestures |
 | gh-address-comments | integrations | openai/skills @ unpinned | unverified | NEEDS REVIEW | local-only |
 | gh-fix-ci | integrations | openai/skills @ unpinned | unverified | NEEDS REVIEW | local-only |
@@ -66,6 +69,8 @@
 | playwright-cli | development | microsoft/playwright-cli @ b21724888b81 | Apache-2.0 | APPROVED | skills/development/playwright-cli |
 | pricing | development | coreyhaines31/marketingskills @ 1f837447b20b | MIT | APPROVED | skills/development/pricing |
 | product-motion-design | creative-media | divyanshu-iitian/agent-website-design-skills @ 77961873e9ee | MIT | APPROVED | skills/creative-media/product-motion-design |
+| prompt-optimizer | productivity | getsentry/skills @ a582c51ee29d | Apache-2.0 | APPROVED | skills/productivity/prompt-optimizer |
+| property-based-testing | development | trailofbits/skills @ 149d7b21f406 | CC-BY-SA-4.0 | APPROVED | skills/development/property-based-testing |
 | prototype | design | emilkowalski/skills @ 0f2e23b32bb1 | MIT | APPROVED | skills/design/prototype |
 | react-hook-form | development | pymodel/react-frontend-skills @ 85f6b473fa54 | MIT | APPROVED | skills/development/react-hook-form |
 | remotion-best-practices | creative-media | remotion-dev/codex-plugin @ add04b89fea3 | MIT | APPROVED | skills/creative-media/remotion-best-practices |

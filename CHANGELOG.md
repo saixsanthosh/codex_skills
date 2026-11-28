@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-11-28
+- Installed five pinned, manually audited global skills: prompt-optimizer, property-based-testing, agentic-actions-auditor, geopandas, and geomaster.
+- Mirrored full upstream license texts and reviewed skill bundles; did not execute helpers or install domain dependencies/apps.
+- Added system, Desktop scan, and security discovery records; rejected debate-skill and skill-scanner for documented security risks.
 
 - Created the local Codex skills library and its pinned manifest.
 - Mirrored 101 license-verified skills; cataloged 24 global-only skills whose repository license terms are incomplete.
